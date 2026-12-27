@@ -1,7 +1,6 @@
 # Scoop Bucket for AstraGram Desktop
 
-<!-- 推送到 GitHub 并替换仓库名后，可取消下行注释启用状态徽章 -->
-<!-- [![Tests](https://github.com/Noctyn/scoop-astragram/actions/workflows/ci.yml/badge.svg)](https://github.com/Noctyn/scoop-astragram/actions/workflows/ci.yml) [![Excavator](https://github.com/Noctyn/scoop-astragram/actions/workflows/excavator.yml/badge.svg)](https://github.com/Noctyn/scoop-astragram/actions/workflows/excavator.yml) -->
+[![Tests](https://github.com/Noctyn/scoop-astragram/actions/workflows/ci.yml/badge.svg)](https://github.com/Noctyn/scoop-astragram/actions/workflows/ci.yml) [![Excavator](https://github.com/Noctyn/scoop-astragram/actions/workflows/excavator.yml/badge.svg)](https://github.com/Noctyn/scoop-astragram/actions/workflows/excavator.yml)
 
 [AstraGram Desktop](https://github.com/Kindness-Net/AstraGram-Desktop) 的自动化 [Scoop](https://scoop.sh) bucket，支持 `x64` 与 `arm64`，每 4 小时通过 GitHub Actions（Excavator）自动检测新版本并同步 SHA-256 哈希。
 
@@ -13,8 +12,6 @@
 | `astragram-beta` | AstraGram Desktop Beta 版 | GitHub Releases Prerelease |
 
 ## 安装与使用
-
-将本仓库推送到 GitHub（例如 `https://github.com/Noctyn/scoop-astragram`）后：
 
 ```powershell
 # 添加 bucket
